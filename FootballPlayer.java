@@ -45,7 +45,7 @@ public class FootballPlayer {
         System.out.println("New Jersey Number (after --): " + jerseyDemo);
 
         // this is task 4
-        System.out.println("\n=== TASK 4: Boolean Logic ===");
+       
         boolean eligible = (age >= 18 && age <= 35 && weightKg < 90);
         if (eligible) {
             System.out.println("Eligible");
